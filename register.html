@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login & Sign Up</title>
+  <link rel="stylesheet" href="Main.css">
+  <style>
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #f3d0f3, #ec6dad, #c00763);
+  background-size: 300% 300%;
+  animation: gradientMove 12s ease infinite;
+  height: 120vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+.footer {
+  margin-top: 80px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  border-radius: 20px 20px 0 0;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer-logo h2 {
+  font-size: 34px;
+  margin-bottom: 5px;
+color: palevioletred;
+
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.footer-links a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ff4fa1;
+}
+
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.footer-socials a {
+  color: #fff;
+  font-size: 20px;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.footer-socials a:hover {
+  color: #ad2f6a;
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #fff0f0;
+}
+
+.container {
+  
+    margin-right: 100px;
+  border: 2px solid rgb(255, 255, 255);
+  backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px 30px;
+  border-radius: 60px;
+  width: 380px;
+  box-shadow: 0 8px 25px rgba(177, 5, 120, 0.719);
+  text-align: center;
+  animation: fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+  font-size: 43px;
+  margin-bottom: 25px;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #e0e0e0;
+}
+
+.form-group input {
+margin-left: 30px;
+    display: relative;
+  width: 80%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.15);
+  color: #141212;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.3s ease, background 0.3s ease;
+}
+
+.form-group input:focus {
+  border-color: #ff6ec7;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+button {
+  width: 50%;
+  padding: 12px;
+  background: linear-gradient(135deg, #ff6ec7, #bb82f0);
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(153, 4, 96, 0.801);
+}
+
+.toggle-link {
+  margin-top: 18px;
+  font-size: 15px;
+  color: #ddd;
+}
+
+.toggle-link a {
+  color: #d80c6b;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.toggle-link a:hover {
+  color: #fff;
+}
+.names{
+    margin-left: 10px;
+    font-size: 13px;
+    color: #5a5959cb;
+}
+.Cosmic{
+    display: flex;
+    z-index: -1;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+color: #e625869c;
+    font-size: 70px;
+}
+  </style>
+</head>
+<body>
+
+
+<H1 class="Cosmic">Cosmic Store.</H1>
+  <div class="container" id="form-container">
+    <form id="login-form">
+      <h2>Login</h2>
+      <div class="form-group">
+        <p class="names">Email</p>
+        <input type="email" placeholder="Enter your email" required>
+      </div>
+      <div class="form-group">
+        <p class="names">Password</p>
+        <input type="password" placeholder="Enter your password" required>
+      </div>
+      <button type="submit">Login</button>
+      <div class="toggle-link">
+        Don’t have an account? <a href="#" onclick="toggleForm()">Sign Up</a>
+      </div>
+    </form>
+    
+    <!-- Sign Up Form -->
+    <form id="signup-form" style="display:none;">
+      <h2>Sign Up</h2>
+      <div class="form-group">
+        <p class="names" id="username">Full Name</p>
+        <input type="text" placeholder="Enter your name" required>
+      </div>
+      <div class="form-group">
+        <p class="names">Email</p>
+        <input type="email" placeholder="Enter your email" required>
+      </div>
+      <div class="form-group">
+        <p class="names">Password</p>
+        <input type="password" placeholder="Create a password" id="signup-password" required>
+      </div>
+      <div class="form-group">
+        <p class="names">Confirm Password</p>
+        <input type="password" id="confirm-password" placeholder="Confirm password" required>
+      </div>
+      <button type="submit" id="signup-submit">Sign Up</button>
+      <div class="toggle-link">
+        Already have an account? <a href="#" onclick="toggleForm()">Login</a>
+      </div>
+    </form>
+  
+
+    
+    <script>
+      function toggleForm() {
+        let loginForm = document.getElementById("login-form");
+        let signupForm = document.getElementById("signup-form");
+    
+        if (loginForm.style.display === "none") {
+          loginForm.style.display = "block";
+          signupForm.style.display = "none";
+        } else {
+          loginForm.style.display = "none";
+          signupForm.style.display = "block";
+        }
+      }
+    
+  
+      document.getElementById("signup-submit").addEventListener("click", function(event) {
+        event.preventDefault(); 
+    
+        let username = document.querySelector('#signup-form input[type="text"]').value;
+        let password = document.getElementById("signup-password").value;
+        let confirmPassword = document.getElementById("confirm-password").value;
+    
+   
+        if (password.length < 8) {
+          alert("Password must be at least 8 characters long.");
+          return; 
+        }
+    
+        if (password !== confirmPassword) {
+          alert("Passwords do not match.");
+          return;
+        }
+    
+      
+        let special = /[!@#$%^&*(),.?":{}|<>]/;
+        if (!special.test(username)) {
+          alert("Username must contain at least one special character.");
+          return;
+        }
+    
+        alert("Welcome!");
+      });
+    
+      document.getElementById("login-form").addEventListener("submit", function(event) {
+        event.preventDefault(); 
+    
+        let email = document.querySelector('#login-form input[type="email"]').value;
+        let password = document.querySelector('#login-form input[type="password"]').value;
+    
+        if (password.length < 8) {
+          alert("Weak password. Try again.");
+        } else {
+          alert("Logged in successfully!");
+        }
+      });
+    </script>
+    
+  </script>
+
+</body>
+</html>

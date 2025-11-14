@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cosmic Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400">
+
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css">
+
+  <link rel="stylesheet" href="style.css">
+ 
+
+</head>
+<body>
+
+  <!-- Top Navbar -->
+  <header class="navbar">
+  <div class="logo">Cosmic Store°</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="contact.html">Contact</a>
+    <a href="AboutUs.html">About</a>
+    <a href="register.html">Log in</a>
+    <a href="gallery.html">gallery</a>
+  </nav>
+
+
+
+  <div class="nav-right">
+      <i class="bi bi-bag-fill"></i>
+    <button class="btn"  onclick="window.location.href='newCollection.html'">New Collection</button>
+  </div>
+</header>
+
+<main>
+  <!-- Carousel -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Discover. <br> Shop, Repeat</h1>
+      <p> "Smart shopping for the modern you." – We’ve Got You Covered
+        our one-stop store for style and tech,Unbox happiness. Every time
+      </p>
+      <button class="explore" onclick="window.location.href='explore.html'">Explore More →</button>
+
+    </div>
+
+    <!-- Image Carousel -->
+    <div class="hero-carousel">
+      <img src="pink airpods.png" class="active" alt="Workout 1">
+      <img src="apple4.png" alt="Workout 2"  >
+      <img src="pink sneaker.png" alt="Workout 3">    
+      <img src="headphones.png" alt="" srcset="">
+    </div>
+
+  </section>
+ <button class="carousel-btn left" onclick="prevSlide()">&#10094;</button>
+      <button class="carousel-btn right" onclick="nextSlide()">&#10095;</button>
+  <!-- Products Section -->
+
+  <section class="products">
+       <div class="model">
+ <img src="model1.jpg" class="pics"  alt="" srcset="">
+ <img src="model2.jpg" class="pics"  alt="" srcset="">
+  <img src="model3.jpg" class="pics"  alt="" srcset="">
+</div>
+    <h2 class="Ourproduct"> Our Products</h2>
+    <h3 style="font-size: 20px; font-weight: 400; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; letter-spacing: 6px;">From sneakers to gadgets– We’ve Got You Covered </h3>
+    <div class="product-grid">
+      <div class="product">Phones</div>
+      <div class="product">Hoodies</div>
+      <div class="product">Sneakers</div>
+      <div class="product">Airpods</div>
+      <div class="product">Smart-Watch</div>
+      
+    </div>
+  </section> 
+  
+<div class="exclusive">
+<img src="pink bubble.png" alt="" srcset="" style="width: 450px; height: auto; opacity: 0.7;">
+  <img class="exclusivepic" src="exclusive.png" alt="Exclusive Product">
+
+  <div class="exclusive-text">
+    <h1>Exclusive</h1>
+
+    <button class="exclusive-btn">Shop Now →</button>
+    <p class="exclusive-sub">Limited Edition • Only this week</p>
+
+    <div class="exclusive-timer-box">
+    <p id="timer"></p>
+  </div>
+</div>
+</main>
+<!-- Footer -->
+ 
+<footer class="footer">
+
+  <div class="footer-container">
+    <div class="footer-logo">
+      <h2>Cosmic Store</h2>
+    
+    </div>
+
+    <div class="footer-links">
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <div class="footer-socials">
+      <a href="www.facebook.com"><i class="bi bi-facebook"></i></a>
+      <a href="www.instagram.com"><i class="bi bi-instagram"></i></a>
+      <a href="www.twitter.com"><i class="bi bi-twitter"></i></a>
+      <p><i class="bi bi-geo-alt-fill"></i> 123 Galaxy Road, Karachi, Pakistan</p>
+      <p><i class="bi bi-telephone-fill"  style="padding-left: 70px"></i> +92 300 1234567</p>
+      <p><i class="bi bi-envelope-fill"  style="padding-left: 70px"></i> support@cosmicstore.com</p>
+      <p><i class="bi bi-clock-fill" style="padding-left: 70px" ></i> Mon - Sat: 9:00 AM - 8:00 PM</p>
+  
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Cosmic Store. All rights reserved.</p>
+  </div>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+
+<script src="Cosmic.js"></script>
+</body>
+</html>

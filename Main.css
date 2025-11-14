@@ -1,0 +1,503 @@
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+overflow-x: hidden;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  
+  min-height: 100vh;
+  background:
+              linear-gradient(130deg,#D78494,#ff83cfde,#f39dcf,#ec7f9c,#bd1a4b)
+}
+main {
+  flex: 1;
+}
+/* //Fonts */
+@font-face {
+  font-family: 'Zalando Sans Expanded';
+  src: url('fonts/ZalandoSans-Expanded.woff2') format('woff2'),
+       url('fonts/ZalandoSans-Expanded.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Navbar */
+.navbar {
+box-shadow: 
+            inset 0 0 20px rgba(250, 245, 245, 0.384);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+ 
+  backdrop-filter: blur(20px);
+  padding: 15px 40px;
+  border-radius: 20px;
+  margin: 5px;
+}
+
+.navbar nav a {
+  font-weight: 400;
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 14px;
+  border-radius: 15px;
+  padding: 9px;
+   border: 1px solid rgba(255, 255, 255, 0.281); 
+  margin: 0 15px;
+  color: rgb(26, 23, 23);
+  text-decoration: none;
+}
+.navbar nav a:hover{
+  color: #fffdfe;
+  background-color: #ce3780;
+  border: 1.9px solid rgb(255, 246, 246) ;
+  box-shadow: 0 0px 20px rgb(206, 54, 135);
+    box-shadow: 0 0px 20px rgb(206, 54, 135);
+ 
+}
+.navbar .btn {
+
+  background: rgba(255,255,255,0.2);
+  border: 2px solid white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  color: rgba(255, 249, 249, 0.644);
+  cursor: pointer;
+}
+/* .carousel */
+.hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 50px 80px;
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero-text h1 {
+      margin-left: 30px;
+      font-size: 3.3em;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .hero-text p {
+      font-size: 17px;
+     margin-left: 30px;
+      margin-bottom: 10px;
+      color: #1f1f1f6b;
+    }
+    .bi.bi.bi-bag-fill{
+ margin-right:20px ;
+}
+    /* Carousel Buttons */
+    .carousel-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0,0,0,0.5);
+      color: white;
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+      border-radius: 50%;
+    }
+    .carousel-btn.left {
+    background-color: #f598bbf3;
+      top: 530px;
+      width: 40px;
+      left: 300px;
+    }
+    .carousel-btn.right {
+     
+      background-color: #f598bbf3;
+      width: 39px;
+      top: 530px;
+      right: 210px;
+    }
+    .carousel-btn.right:focus{
+
+ border: 2px solid rgb(250, 244, 244);
+
+    }
+.carousel-btn.left:focus{
+   border: 2px solid whitesmoke;
+}
+/* explore button */
+.explore {
+      margin-top: 20px;
+      margin-left: 30px;
+     background: #dd085a;
+      color: rgb(228, 226, 227);
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .explore:hover {
+      border: 1px solid white;
+      color: #000;
+      background: #f34689;
+    }
+
+    /* .product */
+    .products {
+     
+      padding: 60px 40px;
+      background: #ffffff1f;
+      text-align: center;
+    }
+
+  
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .Ourproduct{
+      font-size: 40px;
+      margin-top: 100px;
+    }
+    .product {
+
+      border: 1px solid #ffffff2a;
+position: relative;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white; 
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 15px;
+  overflow: hidden;
+  text-shadow: 0 2px 5px rgba(252, 246, 246, 0.719);
+ 
+      padding: 20px;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+.product:nth-child(1) {
+  background: url("apple4.png") no-repeat center/cover;
+}
+.product:nth-child(2) {
+  background: url("pink_hoodie-removebg-preview.png") no-repeat center/cover;
+}
+.product:nth-child(3) {
+  background: url("pink-removebg-preview.png") no-repeat center/cover;
+}
+.product:nth-child(4) {
+  background: url("photo-1610438235354-a6ae5528385c-removebg-preview.png") no-repeat center/cover ;
+}
+.product:nth-child(5) {
+  background: url("pink_watch-removebg-preview.png") no-repeat center/cover ;
+
+}
+    .product:hover {
+      background-color: #9c0740;
+      border:2px solid #9c0d55;
+      transform: scale(1.05);
+  transition: 0.3s ease;
+  box-shadow: 0 10px 20px rgb(129, 5, 67);
+    }
+   
+.hero { display: flex; align-items: center; justify-content: space-between; padding: 50px; gap: 40px; } .hero-text { max-width: 50%; } .hero-carousel { margin-right:100px ; position: relative; width: 400px; height: 400px; overflow: hidden; border-radius: 20px; } .hero-carousel img { width: 100%; height: 100%; object-fit: cover; position: absolute; opacity: 0; transition: opacity 1s ease-in-out; } .hero-carousel img.active { opacity: 1; position: relative; }
+
+
+
+.pics{
+  margin-top: 90px;
+   border: 1px solid rgba(250, 244, 244, 0.26);
+  border-radius: 40px;
+  margin-left: 70px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+/* .exclusive banner */
+.exclusive {
+  margin-left: 100px;
+  margin-top: 40px;
+  width: 100%;
+  height: 100px; 
+  background-color: #f899cd3b;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  gap: 40px; 
+}
+
+.exclusive-text {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;    
+  justify-content: center;
+  text-align: center;
+}
+
+.exclusive h1 {
+  font-size: 64px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(90deg, rgba(122, 7, 189, 0.418), #ff179ed2);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 2px 2px 6px rgba(148, 148, 148, 0.24);
+  margin: 0; 
+}
+
+.exclusive-sub {
+  font-size: 16px;
+  color: #55555570;
+  margin: 10px 0 20px;
+  letter-spacing: 4px;
+  font-weight: 500;
+}
+
+.exclusivepic img {
+  text-shadow: 0 0 20px black;
+  height: 150px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.exclusivepic img:hover {
+  transform: scale(1.05);
+}
+
+.exclusive-btn {
+  width: 160px;
+  height: 45px;
+  border: 2px solid #fff;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #ff4fa1, #ff82d4);
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.exclusive-btn:hover {
+  background: transparent;
+  color: #ff4fa1;
+  border: 2px solid #ff4fa1;
+  box-shadow: 0 0 15px rgba(255, 79, 161, 0.6);
+}
+/* timeeer */
+#timer {
+  font-size: 18px;
+  font-weight: 600;
+  margin: -10px 0 20px;
+  color: #ff4fa1;
+  letter-spacing: 2px;
+}
+/* Footer */
+.footer {
+  margin-top: 80px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  border-radius: 20px 20px 0 0;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer-logo h2 {
+  font-size: 34px;
+  margin-bottom: 5px;
+color: palevioletred;
+
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.footer-links a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ff4fa1;
+}
+
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.footer-socials a {
+  color: #fff;
+  font-size: 20px;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.footer-socials a:hover {
+  color: #ad2f6a;
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #fff0f0;
+}
+/* footer ends */
+
+/* contact page start */
+.contact-wrapper {
+
+  display: flex;
+  justify-content: center;
+  gap: 40px;         
+  margin-top: 90px;
+  flex-wrap: wrap;   
+}
+
+.Contactpage,
+.sendmassage {
+  backdrop-filter: blur(20px);
+  box-shadow:0 0 20px #000;
+   text-align: center; 
+  border: 2px solid rgb(255, 249, 249);
+  border-radius: 20px;
+  background-color: #6d666821;
+  padding: 20px;
+  width: 450px;
+  min-height: 400px;
+  color: white;
+  box-shadow: 2px 4px 10px rgba(255, 227, 227, 0.788);
+}
+
+/* Contact Info */
+.contact-info h2 {
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+color: #bd1052ad;
+  font-size: 52px;
+}
+
+.contact-info p {
+  letter-spacing: 4px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   text-shadow: 0 4px 20px rgb(233, 177, 235);
+  margin: 18px 0;
+  font-size: 17px;
+}
+
+/* Send Message Form */
+.sendmassage h2 {
+  
+ color: #bd1a4b;
+  font-size: 32px;
+  text-align: center;
+}
+
+.sendmassage form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;   
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.sendmassage input,
+.sendmassage textarea {
+  color: #f3eef0;
+  background-color: #db67933f;
+  box-shadow: 2px 0px 1px rgba(255, 227, 227, 0.788);
+  width: 80%;            
+  padding: 15px;
+  border: 2px solid rgb(247, 186, 224);
+  border-radius: 20px;
+  font-size: 14px;
+  text-align: center;   
+}
+.sendmassage input::placeholder,
+.sendmassage textarea::placeholder {
+  color: #ffffff;   
+  opacity: 0.8;    
+  font-style: italic; 
+      font-family: 'Zalando Sans Expanded', sans-serif;
+}
+
+.sendmassage textarea {
+  resize: none;      
+  min-height: 120px;    
+}
+
+.sendmassage button {
+  background: linear-gradient(90deg, #ff4fa1, #ff82d4);
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+.sendmassage button:hover {
+  background: #ff4fa1;
+}
+
+.questionpara{
+      font-family: 'Zalando Sans Expanded', sans-serif;
+  letter-spacing: 2px;
+  text-align: center;
+}
+.bubble-wrapper {
+  
+  display: flex;
+  justify-content: center; 
+  align-items: center;      
+  margin-top: 60px;
+}
+
+.pinkbubble {
+ margin-right: 1100px;
+  width: 400px;
+  height: auto;
+  display: flex;
+}
+
+.Contacthead {
+  position: relative;
+  
+  position: absolute;      
+  color: #ff2779d0;         
+  font-weight: bolder;
+  font-size: 50px;
+  letter-spacing: 8px;
+  text-align: center;
+  text-shadow: 0 2px 8px rgba(146, 6, 6, 0.3);
+}
+
