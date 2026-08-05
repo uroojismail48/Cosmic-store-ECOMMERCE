@@ -36,7 +36,7 @@ main {
 /* Navbar */
 .navbar {
 box-shadow: 
-            inset 0 0 20px rgba(250, 245, 245, 0.384);
+inset 0 0 20px rgba(250, 245, 245, 0.384);
 
   display: flex;
   justify-content: space-between;
@@ -82,26 +82,27 @@ box-shadow:
 }
 .hero {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      padding: 50px 80px;
+      gap: 40px;
+      padding: 50px 5vw;
     }
 
     .hero-text {
-   
       max-width: 500px;
     }
 
     .hero-text h1 {
       margin-left: 30px;
-      font-size: 3.3em;
+      font-size: clamp(1.8rem, 5vw, 3.3em);
       font-weight: 700;
       margin-bottom: 10px;
     }
 
     .hero-text p {
          font-family:  'Zalando Sans Expanded';
-      font-size: 19px;
+      font-size: clamp(14px, 2vw, 19px);
      margin-left: 30px;
       margin-bottom: 10px;
       color: #1f1f1f6b;
@@ -211,7 +212,14 @@ position: relative;
   box-shadow: 0 20px 20px rgb(151, 4, 78);
     }
    
-.hero { display: flex; align-items: center; justify-content: space-between; padding: 50px; gap: 40px; } .hero-text { max-width: 50%; } .hero-carousel { margin-right:100px ; position: relative; width: 400px; height: 400px; overflow: hidden; border-radius: 20px; } .hero-carousel img { width: 100%; height: 100%; object-fit: cover; position: absolute; opacity: 0; transition: opacity 1s ease-in-out; } .hero-carousel img.active { opacity: 1; position: relative; }
+.hero-carousel img {
+  position: absolute;
+  opacity: 0;
+}
+.hero-carousel img.active {
+  opacity: 1;
+  position: relative;
+}
 
     /* Carousel Buttons */
     .carousel-btn {
@@ -227,16 +235,14 @@ position: relative;
     }
     .carousel-btn.left {
     background-color: #f598bbf3;
-      top: 530px;
       width: 40px;
-      left: 300px;
+      left: 10px;
     }
     .carousel-btn.right {
      
       background-color: #f598bbf3;
       width: 39px;
-      top: 530px;
-      right: 210px;
+      right: 10px;
     }
     .carousel-btn.right:focus{
 
@@ -247,7 +253,7 @@ position: relative;
    border: 2px solid whitesmoke;
 }
 .Ourproduct{
-  font-size: 40px;
+  font-size: clamp(1.6rem, 5vw, 2.5rem);
   margin-top: 100px;
 }
 .pics{
@@ -261,13 +267,13 @@ position: relative;
   height: 200px;
 }
 .exclusive {
-  margin-left: 100px;
   margin-top: 40px;
   width: 100%;
-  height: 100px; 
+  height: auto;
   background-color: #f899cd3b;
   display: flex;
   flex-direction: row-reverse;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
   padding: 40px 20px;
@@ -283,7 +289,7 @@ position: relative;
 }
 
 .exclusive h1 {
-  font-size: 64px;
+  font-size: clamp(2rem, 8vw, 4rem);
   font-weight: 900;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -432,7 +438,7 @@ color: palevioletred;
     inset 0 1px 10px rgba(255, 255, 255, 0.1); 
 
   padding: 30px;
-  width: 450px;
+  width: min(450px, 90vw);
   min-height: 400px;
   color: rgb(15, 5, 5);
   text-align: center;
@@ -452,7 +458,7 @@ color: palevioletred;
 
 .contact-info h2 {
 
-  font-size: 48px;
+  font-size: clamp(1.8rem, 6vw, 3rem);
   font-weight: bold;
   background: linear-gradient(90deg, #ff4fa1, #ff82d4);
   -webkit-background-clip: text;
@@ -559,8 +565,7 @@ color: palevioletred;
 }
 
 .pinkbubble {
- margin-right: 1100px;
-  width: 400px;
+  width: min(400px, 80vw);
   height: auto;
   display: flex;
 }
@@ -571,7 +576,7 @@ color: palevioletred;
   position: absolute;      
   color: #ff277a60;         
   font-weight: bolder;
-  font-size: 80px;
+  font-size: clamp(2.2rem, 9vw, 5rem);
   letter-spacing: 8px;
   text-align: center;
   text-shadow: 0 2px 8px rgba(214, 45, 177, 0.3);
@@ -591,7 +596,7 @@ body.about {
 }
 .about-hero h1 {
   color: #d63184;
-  font-size: 74px;
+  font-size: clamp(2.2rem, 9vw, 4.6rem);
 
 }
 .about-hero p {
@@ -678,7 +683,7 @@ body.explore-page {
   
 }
 .explore-hero h1 {
-  font-size: 70px;
+  font-size: clamp(2rem, 8vw, 4.4rem);
   font-weight: 700;
   color: #ff4fa1;
   text-shadow: 0 4px 12px rgba(255, 79, 161, 0.2);
@@ -712,7 +717,7 @@ body.explore-page {
   padding: 60px 20px;
 }
 .explore-section h2 {
-  font-size: 60px;
+  font-size: clamp(1.8rem, 7vw, 3.7rem);
   margin-bottom: 40px;
   color: #ffffffbb;
 }
@@ -750,9 +755,8 @@ body.explore-page {
   align-items: center;
   text-align: center;
   padding: 60px 30px;
-
+  flex-wrap: wrap;
   max-width: 100%;
-height: 100px;
   background: rgba(255, 255, 255, 0.08);
   border-radius: 95px;
   backdrop-filter: blur(15px);
@@ -777,7 +781,7 @@ height: 100px;
   pointer-events: none;
 }
 .explore-text h2 {
-  font-size: 52px;
+  font-size: clamp(1.6rem, 6vw, 3.2rem);
   font-weight: 800;
   margin-bottom: 15px;
 color: #f3f0f0;
@@ -825,7 +829,7 @@ body.collection {
   padding: 50px 20px;
 }
 .collection-hero h1 {
-  font-size: 60px;
+  font-size: clamp(1.8rem, 7vw, 3.7rem);
   font-weight: 800;
   color: #fff;
   text-shadow: 0 4px 20px rgba(0,0,0,0.3);
@@ -870,20 +874,87 @@ body.collection {
   margin-top: 8px;
 }
 
+/* //////////////////////////////////////////// */
+/* Responsive fixes — mobile & tablet */
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 12px 15px;
+    gap: 10px;
+  }
+  .navbar nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .navbar nav a {
+    margin: 4px 6px;
+  }
 
-.collection-cta {
-  margin: 80px 20px;
-  padding: 50px;
-  border-radius: 20px;
-  background: linear-gradient(90deg, #ff4fa1, #ff82d4);
-  color: white;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  .hero {
+    padding: 30px 20px;
+    text-align: center;
+    justify-content: center;
+  }
+  .hero-text h1,
+  .hero-text p,
+  .explore {
+    margin-left: 0;
+  }
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .products {
+    padding: 40px 15px;
+  }
+  .model {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .pics {
+    margin-left: 10px;
+    margin-top: 20px;
+  }
+
+  .exclusive {
+    margin-left: 0;
+    padding: 30px 15px;
+    text-align: center;
+  }
+  .exclusivepic img {
+    width: min(300px, 90vw);
+    height: auto;
+  }
+
+  .contact-wrapper {
+    margin-top: 40px;
+    gap: 20px;
+  }
+
+  .about-hero,
+  .explore-hero,
+  .collection-hero {
+    padding: 30px 20px;
+  }
+
+  .footer-socials {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+  .footer-socials p i {
+    padding-left: 0 !important;
+  }
 }
-.collection-cta h2 {
-  font-size: 36px;
-  margin-bottom: 15px;
-}
-.collection-cta p {
-  font-size: 18px;
-  margin-bottom: 20px;
+
+@media (max-width: 480px) {
+  .exclusive h1 {
+    letter-spacing: 0;
+  }
+  .Contacthead {
+    letter-spacing: 3px;
+  }
 }
